@@ -1,0 +1,12 @@
+336_96_PatchTST_custom_ftM_sl336_ll48_pl96_dm128_nh16_el3_dl1_df256_fc1_ebtimeF_dtTrue_Exp_0  
+mse:0.15198077261447906, mae:0.19977939128875732, rse:0.513575553894043
+
+336_192_PatchTST_custom_ftM_sl336_ll48_pl192_dm128_nh16_el3_dl1_df256_fc1_ebtimeF_dtTrue_Exp_0  
+mse:0.19599545001983643, mae:0.24237792193889618, rse:0.5824233293533325
+
+portfolio_336_30_PatchTST_custom_ftM_sl336_ll48_pl30_dm64_nh8_el2_dl1_df128_fc1_ebtimeF_dtTrue_Exp_0  
+mse:0.8037387132644653, mae:0.4570971429347992, rse:0.17561408877372742
+
+TSLA_60_5_PatchTST_custom_ftM_sl60_ll48_pl5_dm64_nh4_el2_dl1_df128_fc1_ebtimeF_dtTrue_Exp_0  
+mse:0.48947200179100037, mae:0.46670883893966675, rse:0.8097853064537048
+
