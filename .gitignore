@@ -469,3 +469,9 @@ $RECYCLE.BIN/
 *.csv
 *.log
 *.pth
+# === Large files not tracked ===
+*.npy
+*.pth
+*.exe
+results/
+
